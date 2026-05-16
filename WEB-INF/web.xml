@@ -1,0 +1,14 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         version="5.0">
+
+    <servlet>
+        <servlet-name>GuessServlet</servlet-name>
+        <servlet-class>GuessServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>GuessServlet</servlet-name>
+        <url-pattern>/GuessServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>
